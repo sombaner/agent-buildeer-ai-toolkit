@@ -435,14 +435,14 @@ class RequirementsAnalyzer:
             )
 
             # Group gaps by source document if available
-            sources = set()
+            unique_sources = set()
             for gap in gaps:
-                if hasattr(gap, 'source_document'):
-                    sources.add(gap.requirement_text[:50])
+                # Use unique prefixes from requirement text as grouping
+                unique_sources.add(gap.requirement_text[:50])
 
-            if sources:
+            if unique_sources:
                 recommendations.append(
-                    f"Review requirements from {len(sources)} different areas."
+                    f"Review requirements from {len(unique_sources)} different areas."
                 )
 
         if not recommendations:

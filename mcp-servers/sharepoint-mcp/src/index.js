@@ -446,8 +446,9 @@ async function extractRequirements(args) {
   const requirements = [];
   let reqId = 1;
 
-  // Split content into sentences/lines
-  const lines = document.content.split(/[.\n]+/);
+  // Split content into sentences/lines using sentence boundaries and line breaks
+  // This pattern splits on sentence-ending punctuation followed by whitespace/newlines
+  const lines = document.content.split(/(?<=[.!?])\s+|\n+/);
 
   for (const line of lines) {
     const trimmedLine = line.trim();

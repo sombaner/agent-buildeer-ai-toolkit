@@ -7,7 +7,6 @@ enabling the agent to interact with Azure DevOps services for work item health a
 import json
 import os
 import subprocess
-import sys
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Optional
