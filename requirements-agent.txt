@@ -1,0 +1,36 @@
+# Azure DevOps Health Assessment Agent - Python Dependencies
+#
+# This file contains all Python dependencies required for the
+# Azure DevOps Health Assessment Agent with SharePoint integration.
+
+# Azure DevOps
+azure-devops>=7.1.0b3
+
+# SharePoint / Microsoft Graph
+msal>=1.25.0
+msgraph-sdk>=1.2.0
+office365-rest-python-client>=2.5.0
+
+# Text Processing for Requirements Extraction
+python-docx>=1.0.0
+PyPDF2>=3.0.0
+beautifulsoup4>=4.12.0
+
+# Semantic Similarity for Matching
+sentence-transformers>=2.2.0
+scikit-learn>=1.3.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# Azure AI Foundry (for LLM integration)
+azure-ai-projects>=1.0.0b1
+azure-identity>=1.15.0
+
+# HTTP client
+httpx>=0.27.0
+aiohttp>=3.9.0
+
+# Logging and monitoring
+structlog>=24.1.0
